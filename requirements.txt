@@ -1,0 +1,3 @@
+
+# SQL Code Search Tool currently uses only Python standard-library modules.
+# No external runtime packages are required.
