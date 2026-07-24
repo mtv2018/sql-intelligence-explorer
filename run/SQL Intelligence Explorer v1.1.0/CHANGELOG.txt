@@ -1,0 +1,31 @@
+Version 1.1.0
+
+New Features
+
+• Professional application branding
+• MTV application icon
+• Splash screen
+• About dialog
+• Search timing
+• Status bar improvements
+• Persistent settings
+• CSV export
+• Duplicate removal
+
+Improvements
+
+• Improved search performance
+
+• Improved application layout
+
+• Better user experience
+
+Bug Fixes
+
+• Folder selection
+
+• Settings persistence
+
+• Icon loading
+
+• Search summary
